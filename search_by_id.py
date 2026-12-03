@@ -1,4 +1,4 @@
-# search by id function 
+# search by ID function
 def search_by_id():
     student_id = read_student_id()
     records = read_records()
