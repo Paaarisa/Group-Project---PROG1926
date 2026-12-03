@@ -8,4 +8,6 @@ def search_by_id():
         print(f"Student ID {student_id} was not found.")
         return
 
-    print_student(records[index])
+    print_student(records[index]) 
+    xfggfghh
+    jsojdkdk
