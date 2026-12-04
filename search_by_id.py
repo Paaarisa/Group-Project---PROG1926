@@ -1,3 +1,9 @@
+#---Parisa---
+# so basically this is a function that searches for a student record by their ID
+# i used 'def' this is what we use to define a function in python
+# it first prompts the user to enter the ID of the student they want to search for
+# Then, it reads the saved student records into a list and checks if the student with that ID exists in the list 
+# If the student is found, it prints their details; otherwise, it informs the user that the student was not found
 # search by ID function
 def search_by_id():
     student_id = read_student_id()
@@ -9,5 +15,5 @@ def search_by_id():
         return
 
     print_student(records[index]) 
-    xfggfghh
-    jsojdkdk
+
+   
