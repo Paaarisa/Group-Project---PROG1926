@@ -9,5 +9,3 @@ def search_by_id():
         return
 
     print_student(records[index]) 
-    xfggfghh
-    jsojdkdk
