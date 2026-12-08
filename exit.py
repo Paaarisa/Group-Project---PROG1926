@@ -1,6 +1,6 @@
 from main import show_menu
 from delete_records import delete_records
-5
+
 def main():
     while True:
         show_menu()
