@@ -1,5 +1,5 @@
 def delete_records():
-    student_id = read_student_id()
+    student_id = input("Enter the student ID: ")
     records = read_records()
     index = find_record_index(records, student_id)
 
@@ -10,4 +10,3 @@ def delete_records():
     del records[index]
     save_records(records)
     print("Student ID deleted successfully.")
-    
